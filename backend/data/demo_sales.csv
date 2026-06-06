@@ -1,0 +1,47 @@
+Date,Region,Category,Product,Quantity,Unit_Price,Revenue,Customer_Segment
+2024-01-05,North,Electronics,Laptop Pro,12,899.99,10799.88,Enterprise
+2024-01-08,South,Furniture,Office Desk,25,349.50,8737.50,SMB
+2024-01-12,East,Electronics,Wireless Mouse,150,29.99,4498.50,Consumer
+2024-01-15,West,Fashion,Winter Jacket,45,129.99,5849.55,Consumer
+2024-01-18,North,Electronics,Monitor 27in,30,399.00,11970.00,Enterprise
+2024-01-22,South,Fashion,Running Shoes,80,89.99,7199.20,Consumer
+2024-01-25,East,Furniture,Ergonomic Chair,18,549.00,9882.00,Enterprise
+2024-01-28,West,Electronics,Tablet Air,22,649.99,14299.78,SMB
+2024-02-02,North,Fashion,Leather Belt,60,49.99,2999.40,Consumer
+2024-02-06,South,Electronics,Smart Watch,35,299.99,10499.65,SMB
+2024-02-10,East,Furniture,Bookshelf,15,199.00,2985.00,Consumer
+2024-02-14,West,Fashion,Summer Dress,55,79.99,4399.45,Consumer
+2024-02-18,North,Electronics,Headphones,90,149.99,13499.10,Consumer
+2024-02-22,South,Furniture,Standing Desk,10,799.00,7990.00,Enterprise
+2024-02-26,East,Fashion,Silk Scarf,40,59.99,2399.60,SMB
+2024-03-01,West,Electronics,Gaming Console,8,499.99,3999.92,Consumer
+2024-03-05,North,Furniture,Conference Table,5,1299.00,6495.00,Enterprise
+2024-03-09,South,Fashion,Casual Shirt,100,39.99,3999.00,Consumer
+2024-03-13,East,Electronics,Webcam HD,70,79.99,5599.30,SMB
+2024-03-17,West,Furniture,File Cabinet,20,159.00,3180.00,SMB
+2024-03-21,North,Fashion,Designer Handbag,15,299.99,4499.85,Consumer
+2024-03-25,South,Electronics,Bluetooth Speaker,55,69.99,3849.45,Consumer
+2024-03-29,East,Furniture,Office Lamp,35,45.00,1575.00,Consumer
+2024-04-02,West,Fashion,Athletic Shorts,75,34.99,2624.25,Consumer
+2024-04-06,North,Electronics,Laptop Pro,18,899.99,16199.82,Enterprise
+2024-04-10,South,Furniture,Office Desk,30,349.50,10485.00,SMB
+2024-04-14,East,Fashion,Winter Jacket,50,129.99,6499.50,Consumer
+2024-04-18,West,Electronics,Monitor 27in,25,399.00,9975.00,Enterprise
+2024-04-22,North,Fashion,Running Shoes,95,89.99,8549.05,Consumer
+2024-04-26,South,Electronics,Tablet Air,28,649.99,18199.72,SMB
+2024-05-01,East,Furniture,Ergonomic Chair,22,549.00,12078.00,Enterprise
+2024-05-05,West,Fashion,Leather Belt,70,49.99,3499.30,Consumer
+2024-05-09,North,Electronics,Smart Watch,42,299.99,12599.58,SMB
+2024-05-13,South,Furniture,Bookshelf,18,199.00,3582.00,Consumer
+2024-05-17,East,Fashion,Summer Dress,65,79.99,5199.35,Consumer
+2024-05-21,West,Electronics,Headphones,110,149.99,16498.90,Consumer
+2024-05-25,North,Furniture,Standing Desk,12,799.00,9588.00,Enterprise
+2024-05-29,South,Fashion,Silk Scarf,48,59.99,2879.52,SMB
+2024-06-02,East,Electronics,Gaming Console,10,499.99,4999.90,Consumer
+2024-06-06,West,Furniture,Conference Table,6,1299.00,7794.00,Enterprise
+2024-06-10,North,Fashion,Casual Shirt,120,39.99,4798.80,Consumer
+2024-06-14,South,Electronics,Webcam HD,85,79.99,6799.15,SMB
+2024-06-18,East,Furniture,File Cabinet,25,159.00,3975.00,SMB
+2024-06-22,West,Fashion,Designer Handbag,20,299.99,5999.80,Consumer
+2024-06-26,North,Electronics,Bluetooth Speaker,65,69.99,4549.35,Consumer
+2024-06-30,South,Furniture,Office Lamp,40,45.00,1800.00,Consumer
